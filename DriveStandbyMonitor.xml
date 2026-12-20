@@ -9,5 +9,5 @@
     This plugin allows you to monitor the standby status of your drives at a regular interval.
 </Description>
 <Support>https://forums.unraid.net/topic/147982-drive-standby-monitor-plugin-support/</Support>
-<Icon>https://cloud.richards-rogan.family/s/fFZeaD3ypnxxBCm/download/logo.png</Icon>
+<Icon>https://raw.githubusercontent.com/EldonMcGuinness/UnraidCA/master/images/drivestandbymonitor-icon.png</Icon>
 </Containers>
